@@ -1,0 +1,24 @@
+# Visual Studio and user-specific settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# Build, publish, and package output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+*.nupkg
+*.snupkg
+TestResults/
+
+# Local data and temporary files
+games.json
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
