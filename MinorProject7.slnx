@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GameLibrary.ConsoleApp/GameLibrary.ConsoleApp.csproj" />
+  <Project Path="GameLibrary.Services/GameLibrary.Services.csproj" />
+</Solution>
